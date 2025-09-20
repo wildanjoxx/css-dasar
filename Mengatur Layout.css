@@ -1,0 +1,15 @@
+.container {
+    width: 800px;
+    margin: 30px auto;
+}
+img {
+    float: left;
+    margin-right: 10px;
+    width: 300px;
+}
+.clear1 {
+    clear: left;
+}
+.clear2 {
+    clear: left;
+}

@@ -1,0 +1,58 @@
+.animation {
+    width: 300px;
+    height: 70px;
+    background-color: green;
+    margin: 30px;
+    
+    animation: warna 5s linear infinite reverse;
+    /* secara detail dari code diatas tersebut
+    animation-name: warna;
+    animation-duration: 5s; 5second atau 5detik
+
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse; alternate(berbalik dari kiri ke kanan), reverse(kebalikannya)*/
+    
+}
+@keyframes warna {
+    0% {
+        background-color: red;
+        width: 100px;
+    }
+    30% {
+        background-color: blue;
+        width: 300px;
+    }
+    80% {
+        background-color: yellow;
+        width: 500px;
+    }
+    100% {
+        background-color: black;
+        width: 1000px;
+    }
+}
+
+.container {
+    width: 200px;
+    height: 20px;
+    background-color: white;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+.loader {
+    width: 10px;
+    height: 20px;
+    background-color: teal;
+    border-radius: 10px;
+
+    animation: loader 2s linear infinite reverse;
+}
+@keyframes loader {
+    0% {
+        width: 0;
+    }
+    50% {
+        width: 200px;
+    }
+}

@@ -1,0 +1,52 @@
+.container {
+    width: 500px;
+    height: 500px;
+    border: 3px solid;
+    margin: 50px auto;
+    display: flex;
+    /* flex-wrap: wrap;
+    flex-direction: column-reverse;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: stretch; */
+}
+.flex-box1,
+.flex-box2,
+.flex-box3,
+.flex-box4 {
+    width: 100px;
+    height: 100px;
+    background-color: grey;
+    margin: 5px;
+    color: black;
+    font-size: 25px;
+}       
+/* 
+.flex-box1 {
+    order: 4;
+}
+.flex-box2 {
+    order: 3;
+}
+.flex-box3 {
+    order: 2;
+}
+.flex-box4 {
+    order: 1;
+} */
+
+/* .flex-box1 {
+    flex: 1;
+}
+.flex-box2 {
+    flex: 4;
+}
+.flex-box3 {
+    flex: 4;
+}
+.flex-box4 {
+    flex: 1;
+} */
+.flex-box2 {
+    align-self: stretch;
+}

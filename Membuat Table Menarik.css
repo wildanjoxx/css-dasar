@@ -1,0 +1,20 @@
+table {
+    margin: 50px auto;
+    border-spacing: 0px;
+    border-left: 1px solid teal;
+    border-right: 1px solid teal;
+    border-bottom: 1px solid teal;
+}
+th {
+    background-color: teal;
+    color: white;
+    padding: 10px;
+    border: 1px solid black;
+}
+td {
+    padding: 10px;
+    border: 1px solid teal;
+}
+tr:nth-child(even) {
+    background-color: bisque;
+}

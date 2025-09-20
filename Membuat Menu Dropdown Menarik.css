@@ -1,0 +1,134 @@
+nav {
+    width: 650px;
+    padding-left: 25px;
+    margin-left: 20px;
+    background-color: grey;
+}
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+ul li {
+    display: inline-block;
+    margin-left: 1px;
+}
+ul li a {
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+    display: block;
+}
+ul li .submenu1 {
+    background-color: grey;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li:hover .submenu1 {
+    display: block;
+}
+.submenu1 li {
+    display: block;
+    width: 100%;
+}
+.submenu1 li a {
+    padding: 10px;
+    color: white;
+}
+.submenu1 li a:hover {
+    background-color: powderblue;
+    color: grey;
+}
+
+
+ul li .submenu2 {
+    background-color: grey;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li:hover .submenu2 {
+    display: block;
+}
+.submenu2 li {
+    display: block;
+    width: 100%;
+}
+.submenu2 li a {
+    padding: 10px;
+    color: white;
+}
+.submenu2 li a:hover {
+    background-color: powderblue;
+    color: grey;
+}
+
+
+ul li .submenu3 {
+    background-color: grey;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li:hover .submenu3 {
+    display: block;
+}
+.submenu3 li {
+    display: block;
+    width: 100%;
+}
+.submenu3 li a {
+    padding: 10px;
+    color: white;
+}
+.submenu3 li a:hover {
+    background-color: powderblue;
+    color: grey;
+}
+
+
+ul li .submenu4 {
+    background-color: grey;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li:hover .submenu4 {
+    display: block;
+}
+.submenu4 li {
+    display: block;
+    width: 100%;
+}
+.submenu4 li a {
+    padding: 10px;
+    color: white;
+}
+.submenu4 li a:hover {
+    background-color: powderblue;
+    color: grey;
+}
+
+
+ul li .submenu5 {
+    background-color: grey;
+    display: none;
+    position: absolute;
+    padding: 0;
+}
+ul li:hover .submenu5 {
+    display: block;
+}
+.submenu5 li {
+    display: block;
+    width: 100%;
+}
+.submenu5 li a {
+    padding: 10px;
+    color: white;
+}
+.submenu5 li a:hover {
+    background-color: powderblue;
+    color: grey;
+}

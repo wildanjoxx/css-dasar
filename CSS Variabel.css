@@ -1,0 +1,23 @@
+:root {
+    --var-warna-merah:#e00909;
+    --var-warna-biru:#4b05bb;
+    --var-warna-green:#008000;
+    --var-marin-top:50px;
+}
+.container {
+    width: 400px;
+    border: 2px solid var(--var-warna-green);
+    margin: 0 auto;
+    padding: 10px;
+    color: gr;
+}
+h1 {
+    color: var(--var-warna-merah);
+}
+p {
+    color: var(--var-warna-biru);
+    margin-top: var(--var-marin-top);
+}
+span {
+    background-color: var(--var-warna-merah);
+}
